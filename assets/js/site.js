@@ -12,7 +12,7 @@
   const firstVisit = (() => { try { const v = !sessionStorage.getItem('mz'); sessionStorage.setItem('mz', 1); return v; } catch (e) { return false; } })();
   if (curtain) {
     if (firstVisit && !reduce) curtain.classList.add('intro');
-    requestAnimationFrame(() => setTimeout(() => root.classList.add('ready'), firstVisit && !reduce ? 1300 : 60));
+    setTimeout(() => root.classList.add('ready'), firstVisit && !reduce ? 1300 : 60);
     addEventListener('pageshow', e => { if (e.persisted) root.classList.remove('leaving'); });
     document.addEventListener('click', e => {
       const a = e.target.closest('a[href]'); if (!a || reduce) return;

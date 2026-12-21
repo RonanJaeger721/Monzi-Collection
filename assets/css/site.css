@@ -381,8 +381,10 @@ h2 em,h1 em{font-weight:400}
 .tl-link{display:inline-flex;gap:12px;align-items:center;font:500 11px/1 var(--sans);letter-spacing:.22em;text-transform:uppercase;padding-bottom:8px;background:linear-gradient(currentColor,currentColor) 0 100%/100% 1px no-repeat;transition:background-size .5s var(--ease)}
 .tl-link:hover{background-size:30% 1px}
 /* curtain + intro */
-.curtain{position:fixed;inset:0;z-index:200;background:var(--olive-deep);display:grid;place-items:center;pointer-events:none;opacity:1;transition:opacity .9s var(--ease)}
-.curtain img{width:120px;opacity:0;transform:translateY(12px) scale(.96);transition:opacity 1s var(--ease),transform 1.2s var(--ease)}
+.curtain{position:fixed;inset:0;z-index:200;background:var(--olive-deep);display:flex;align-items:center;justify-content:center;pointer-events:none;opacity:1;transition:opacity .9s var(--ease);animation:curtainFailsafe .6s 3s forwards}
+@keyframes curtainFailsafe{to{opacity:0;visibility:hidden}}
+html.leaving .curtain{animation:none}
+.curtain img{width:120px;margin:0 auto;flex:none;opacity:0;transform:translateY(12px) scale(.96);transition:opacity 1s var(--ease),transform 1.2s var(--ease)}
 .curtain.intro img{opacity:1;transform:none}
 html.ready .curtain{opacity:0}
 html.ready .curtain img{opacity:0;transition-duration:.5s}
