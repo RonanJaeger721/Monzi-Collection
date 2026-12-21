@@ -1,3 +1,5 @@
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/cinzel-latin-400-normal.woff2) format('woff2')}
+@font-face{font-family:'Cinzel';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/cinzel-latin-500-normal.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:400;font-display:swap;src:url(../fonts/cormorant-garamond-latin-400-normal.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-style:italic;font-weight:400;font-display:swap;src:url(../fonts/cormorant-garamond-latin-400-italic.woff2) format('woff2')}
 @font-face{font-family:'Cormorant Garamond';font-style:normal;font-weight:500;font-display:swap;src:url(../fonts/cormorant-garamond-latin-500-normal.woff2) format('woff2')}
@@ -428,3 +430,18 @@ html.leaving .curtain{opacity:1;transition:opacity .5s var(--ease)}
 .phero .stage img{object-fit:cover!important}
 .filters button{border:0;border-radius:0;padding:10px 2px;margin-right:22px;background:linear-gradient(currentColor,currentColor) 0 100%/0 1px no-repeat;transition:background-size .4s var(--ease),color .3s;color:var(--muted)}
 .filters button[aria-pressed=true]{background-size:100% 1px;color:var(--ink);background-color:transparent}
+
+/* brand lockup */
+.brand{flex-direction:row;align-items:center;gap:12px}
+.brand .mk{width:44px;height:auto;display:block}
+.brand .mk.dk{display:none}
+.hdr.solid .brand .mk.lt,.hdr.always .brand .mk.lt{display:none}
+.hdr.solid .brand .mk.dk,.hdr.always .brand .mk.dk{display:block}
+.menu-open .hdr .brand .mk.lt{display:block}.menu-open .hdr .brand .mk.dk{display:none}
+.brand .wm{display:flex;flex-direction:column;line-height:1;align-items:center}
+.brand small{font:400 8.5px/1 Cinzel,serif;letter-spacing:.42em;margin-left:.42em}
+.brand b{font:400 22px/1 Cinzel,serif;letter-spacing:.16em;margin:3px 0 3px .16em;text-transform:none}
+.ftr .brand .mk{width:64px}
+.ftr .brand b{font-size:28px}
+.quote .mk{height:auto;width:150px}
+.wa-line{font-size:14px;opacity:.85;margin-top:10px}

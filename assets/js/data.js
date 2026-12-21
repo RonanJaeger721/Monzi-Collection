@@ -1,7 +1,6 @@
 /* Single source of truth for Monzi Collection content (from Danai's WhatsApp brief, 20 Dec 2026). */
 window.MONZI = {
-  // TODO: confirm the public Monzi WhatsApp number with Danai. Empty = WhatsApp lets the visitor choose a chat.
-  whatsapp: "",
+  whatsapp: "263782862447",
   brands: {
     hills: { name: "Monzi Hills", line: "Stay Beautifully.", url: "monzi-hills.html" },
     botanica: { name: "Monzi Botanica", line: "Glow Naturally.", url: "monzi-botanica.html" },

@@ -13,16 +13,16 @@ def head(title, desc, page, accent="var(--olive)", hdr_always=False):
     return f"""<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>{title}</title><meta name="claude:search" content="The Monzi Collection website: a luxury lifestyle brand site for Monzi Hills hilltop estate, Monzi Botanica natural skin and hair care, and Monzi Living furniture. Visitors explore chalets, weddings, the Cave Rock lounge, products and furniture, and send enquiries to WhatsApp. Olive, cream and timber tones with elegant serif type."><meta name="description" content="{desc}"><meta name="theme-color" content="#262A18">
 <meta property="og:title" content="{title}"><meta property="og:description" content="{desc}"><meta property="og:image" content="assets/img/estate-pool-dusk.webp">
-<link rel="icon" href="assets/logo/hills-mark.png"><link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="icon" href="assets/logo/collection-mark.svg" type="image/svg+xml"><link rel="preload" href="assets/fonts/cormorant-garamond-latin-500-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="assets/css/site.css?v={ver('assets/css/site.css')}"><style>:root{{--accent:{accent}}}</style></head>
-<body><div class="curtain" aria-hidden="true"><img src="assets/logo/hills-mark-light.png" alt=""></div><a href="#main" class="sr-skip" style="position:absolute;left:-999px">Skip to content</a>
+<body><div class="curtain" aria-hidden="true"><img src="assets/logo/collection-mark-light.svg" alt=""></div><a href="#main" class="sr-skip" style="position:absolute;left:-999px">Skip to content</a>
 <header class="hdr{' always' if hdr_always else ''}"><div class="wrap">
-<a class="brand" href="index.html" aria-label="The Monzi Collection home"><small>The</small><b>Monzi</b><small>Collection</small></a>
+<a class="brand" href="index.html" aria-label="The Monzi Collection home"><img class="mk lt" src="assets/logo/collection-mark-light.svg" alt=""><img class="mk dk" src="assets/logo/collection-mark.svg" alt=""><span class="wm"><small>THE</small><b>MONZI</b><small>COLLECTION</small></span></a>
 <nav class="nav" aria-label="Main">{nav}<a class="btn solid" href="contact.html">Enquire</a></nav>
 <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></header><main id="main">"""
 
 FOOT = r"""</main><footer class="ftr"><div class="wrap"><div class="top">
-<div><a class="brand" href="index.html"><small>The</small><b>Monzi</b><small>Collection</small></a><p class="promise">Stay. Glow. Live.</p><p style="opacity:.7;margin-top:14px;max-width:34ch;font-size:14px">One dream. Three brands. One lifestyle.</p></div>
+<div><a class="brand" href="index.html" aria-label="The Monzi Collection home"><img class="mk" src="assets/logo/collection-mark-light.svg" alt=""><span class="wm"><small>THE</small><b>MONZI</b><small>COLLECTION</small></span></a><p class="promise">Stay. Glow. Live.</p><p style="opacity:.7;margin-top:14px;max-width:34ch;font-size:14px">One dream. Three brands. One lifestyle.</p><p class="wa-line"><a href="https://wa.me/263782862447" target="_blank" rel="noopener">WhatsApp +263 78 286 2447</a></p></div>
 <div><h4>The Collection</h4><ul><li><a href="about.html">About the Collection</a></li><li><a href="monzi-hills.html">Monzi Hills</a></li><li><a href="monzi-botanica.html">Monzi Botanica</a></li><li><a href="monzi-living.html">Monzi Living</a></li></ul></div>
 <div><h4>Visit</h4><ul><li><a href="monzi-hills.html#plan">Plan your stay</a></li><li><a href="monzi-hills.html#weddings">Weddings</a></li><li><a href="monzi-hills.html#cave">Cave Rock Bar &amp; Lounge</a></li><li><a href="contact.html">Contact us</a></li></ul></div>
 <div><h4>Join the Monzi community</h4><form class="nl" novalidate><label class="sr" for="nl-e" style="position:absolute;left:-999px">Email</label><input id="nl-e" type="email" placeholder="Your email address" autocomplete="email"><button>Join</button></form><p style="font-size:12px;opacity:.6;margin-top:10px">Opens WhatsApp to add you to the list.</p></div>
@@ -84,7 +84,7 @@ home = head("The Monzi Collection | Stay. Glow. Live.", "The Monzi Collection br
 <a class="card" href="monzi-hills.html#plan"><figure>{img('garden-dining-circle','Circular garden dining deck lit at dusk')}</figure><h3>Signature Dining</h3><p>Locally inspired cuisine with panoramic views.</p></a>
 </div></section>
 
-<section class="sec" style="background:var(--cream)"><div class="wrap quote rv"><img class="mk" src="assets/logo/hills-mark.png" alt=""><blockquote>One dream. Three brands. One lifestyle.</blockquote><p class="eyebrow">Welcome to The Monzi Collection</p><div style="margin-top:34px"><a class="btn solid" href="about.html">Our story <span class="ar">→</span></a></div></div></section>
+<section class="sec" style="background:var(--cream)"><div class="wrap quote rv"><img class="mk" src="assets/logo/collection-mark.svg" alt="The Monzi Collection"><blockquote>One dream. Three brands. One lifestyle.</blockquote><p class="eyebrow">Welcome to The Monzi Collection</p><div style="margin-top:34px"><a class="btn solid" href="about.html">Our story <span class="ar">→</span></a></div></div></section>
 """ + foot()
 
 # ---------------- HILLS ----------------
@@ -100,7 +100,7 @@ plan_form = """<form class="glass" data-wa="Hello Monzi Hills, I'd like to plan 
 
 hills = head("Monzi Hills | Hilltop Estate, Luxury Chalets, Weddings & Retreats", "Monzi Hills is an intimate hilltop estate with 7 luxury chalets, weddings, retreats, spa, signature dining and the Monzi Cave Rock Bar & Lounge.", "monzi-hills.html") + f"""
 <section class="hero center"><div class="bg">{img('estate-pool-dusk','Monzi Hills infinity pool and terraces at dusk', lazy=False)}</div>
-<div class="wrap" style="text-align:center"><img src="assets/logo/hills-light.png" alt="Monzi Hills. With Love From Our Hills To Your Heart. Luxury Chalets, Weddings, Retreats." class="fade-in" style="width:min(520px,86vw);margin:0 auto 26px;filter:drop-shadow(0 6px 30px rgba(0,0,0,.35))">
+<div class="wrap" style="text-align:center"><img src="assets/logo/hills-light.png" alt="Monzi Hills, Hilltop Estate. With Love From Our Hills To Your Heart. Luxury Chalets, Weddings, Retreats." class="fade-in" style="width:min(520px,86vw);margin:0 auto 26px;filter:drop-shadow(0 6px 30px rgba(0,0,0,.35))">
 <div class="fade-in" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn solid" href="#plan" style="--accent:#B08A4A">Plan your stay <span class="ar">→</span></a><a class="btn light" href="#menu">The Experience Menu</a></div></div><span class="scroll-cue" aria-hidden="true"></span></section>
 
 <section class="sec" id="stay"><div class="wrap"><div class="intro"><div class="rv"><p class="eyebrow">Stay Beautifully.</p><h2 style="margin-top:16px">With love, from our hills <em>to your heart.</em></h2></div>
@@ -212,7 +212,7 @@ about = head("About The Monzi Collection | Three Expressions. One Distinctive Li
 contact = head("Contact The Monzi Collection", "Enquire about Monzi Hills stays, weddings and retreats, Monzi Botanica products or Monzi Living furniture.", "contact.html", hdr_always=True) + f"""
 <section class="sec" style="padding-top:170px"><div class="wrap split" style="align-items:start">
 <div class="rv"><p class="eyebrow">Contact Us</p><h1 style="font-size:clamp(52px,7vw,110px);margin-top:16px">Let's create <em>something beautiful.</em></h1>
-<p class="lead" style="margin-top:22px">Tell us which Monzi brand you're enquiring about and we'll prepare your message for the team on WhatsApp.</p>
+<p class="lead" style="margin-top:22px">Tell us which Monzi brand you're enquiring about and we'll prepare your message for the team on WhatsApp.</p><p class="lead" style="margin-top:14px">Or message us directly: <a href="https://wa.me/263782862447" target="_blank" rel="noopener" style="text-decoration:underline">+263 78 286 2447</a></p>
 <figure class="mask" style="margin-top:40px;border-radius:6px;overflow:hidden;aspect-ratio:4/3">{img('sunset-deck','A private Monzi Hills deck at sunset')}</figure></div>
 <form class="light-form rv d1" data-wa="Hello Monzi Collection," novalidate style="background:var(--cream);padding:clamp(22px,3vw,40px);border-radius:14px">
 <span class="lbl">Which brand?</span><div class="chips" data-label="Brand" data-chips-required>{''.join(f'<label><input type="checkbox" value="{b}"><span>{b}</span></label>' for b in ['Monzi Hills','Monzi Botanica','Monzi Living','The Collection'])}</div><p class="err" style="font-size:12px;color:#A3452B;margin:-12px 0 12px"></p>
