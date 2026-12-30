@@ -182,7 +182,7 @@
       $$('[data-label]', f).forEach(el => {
         let v;
         if (el.matches('.chips')) v = $$('input:checked', el).map(i => i.value).join(', ');
-        else v = el.value;
+        else v = el.tagName === 'SELECT' ? (el.options[el.selectedIndex] || {}).text : el.value;
         if (v && v.trim()) lines.push(`${el.dataset.label}: ${v.trim()}`);
       });
       openWA(lines.join('\n'));
@@ -211,6 +211,43 @@
     watch(cat);
     $$('[data-wa-item]', cat).forEach(b => b.addEventListener('click', () => openWA(b.dataset.waItem)));
   }
+
+
+  /* ---------- Monzi Hills packages + booking ---------- */
+  const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+  const EXP = { weddings: 'Weddings', proposals: 'Proposals', picnics: 'Picnic Experiences', camping: 'Bush Camping', retreats: 'Day Retreats' };
+  $$('[data-pkgs]').forEach(box => {
+    const key = box.dataset.pkgs, list = (D.hills && D.hills[key]) || [];
+    box.innerHTML = list.map((p, i) => `<article class="pkg rv" style="--d:${(i % 3) * 80}ms">
+      ${box.dataset.img && p.img ? `<figure><img loading="lazy" src="${esc(p.img)}" alt="${esc(p.name)} at Monzi Hills"></figure>` : ''}
+      <div class="pkg-top"><span class="pkg-no">${String(i + 1).padStart(2, '0')}</span>${p.tag ? `<span class="pkg-tag">${esc(p.tag)}</span>` : ''}</div>
+      <h3>${esc(p.name)}</h3>
+      <p class="pkg-price">${p.price ? esc(p.price) : 'Price on enquiry'}${p.guests ? `<span>${esc(p.guests)}</span>` : ''}</p>
+      <p class="pkg-desc">${esc(p.desc)}</p>
+      ${p.inc.length ? `<ul class="pkg-inc">${p.inc.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      <button type="button" class="btn solid pkg-btn" data-book="${key}" data-pkg="${esc(p.name)}">Enquire &amp; Reserve <span class="ar">→</span></button>
+    </article>`).join('');
+    watch(box);
+  });
+  const dlg = $('#book');
+  if (dlg) {
+    const f = $('form', dlg), selExp = $('#b-exp', f), selPkg = $('#b-pkg', f);
+    selExp.innerHTML = Object.entries(EXP).map(([k, v]) => `<option value="${k}">${v}</option>`).join('');
+    const fillPkgs = (k, pick) => { selPkg.innerHTML = (D.hills[k] || []).map(p => `<option${p.name === pick ? ' selected' : ''}>${esc(p.name)}${p.price ? ' · ' + esc(p.price) : ''}</option>`).join('') + '<option>Not sure yet, please advise</option>'; };
+    selExp.addEventListener('change', () => fillPkgs(selExp.value));
+    const open = (k = 'picnics', pick) => { selExp.value = k; fillPkgs(k, pick); $('.handoff', f).textContent = ''; dlg.showModal(); lenis && lenis.stop(); setTimeout(() => $('#b-date', f).focus(), 50); };
+    document.addEventListener('click', e => { const b = e.target.closest('[data-book]'); if (!b) return; e.preventDefault(); open(b.dataset.book || 'picnics', b.dataset.pkg); });
+    $$('[data-close]', dlg).forEach(b => b.addEventListener('click', () => dlg.close()));
+    dlg.addEventListener('close', () => lenis && lenis.start());
+    dlg.addEventListener('click', e => { if (e.target === dlg) dlg.close(); });
+    const today = new Date(); const pad = n => String(n).padStart(2, '0');
+    $('#b-date', f).min = `${today.getFullYear()}-${pad(today.getMonth() + 1)}-${pad(today.getDate())}`;
+  }
+  /* gallery filter */
+  $$('.gfilters button').forEach(b => b.addEventListener('click', () => {
+    $$('.gfilters button').forEach(x => x.setAttribute('aria-pressed', x === b));
+    $$('.gallery figure').forEach(fg => fg.hidden = b.dataset.g !== 'all' && fg.dataset.g !== b.dataset.g);
+  }));
 
   /* newsletter */
   $$('.nl').forEach(f => f.addEventListener('submit', e => {

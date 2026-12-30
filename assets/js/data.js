@@ -1,6 +1,8 @@
 /* Single source of truth for Monzi Collection content (from Danai's WhatsApp brief, 20 Dec 2026). */
 window.MONZI = {
-  whatsapp: "263782862447",
+  whatsapp: "263720030199", // Monzi Hills bookings line (Danai, 28 Dec brief)
+  email: "experiences@monzihills.com",
+  location: "Goromonzi–Ruwa area, about 40 minutes from Harare CBD",
   brands: {
     hills: { name: "Monzi Hills", line: "Stay Beautifully.", url: "monzi-hills.html" },
     botanica: { name: "Monzi Botanica", line: "Glow Naturally.", url: "monzi-botanica.html" },
@@ -59,4 +61,233 @@ window.MONZI = {
       { name: "The Ember Bar Cabinet", img: "ember-cabinet", d: "Luxury drinks cabinet for home bars and entertainment spaces.", dim: "W 100 · D 45 · H 160 cm" } ] }
   ],
   decor: ["Botanical Vases", "Artisan Mirrors", "Luxury Throws", "Candle Collection", "Fragrance Diffusers", "Woven Baskets", "Statement Wall Art", "Heritage Rugs"]
+,
+  hills: {
+  "weddings": [
+    {
+      "name": "The Elopement Package",
+      "price": "US$700",
+      "guests": "2 to 20 guests",
+      "desc": "A private, romantic ceremony in the hills.",
+      "inc": [
+        "Private romantic ceremony",
+        "Floral décor",
+        "Celebration toast",
+        "Venue coordination"
+      ]
+    },
+    {
+      "name": "The Intimate Wedding",
+      "price": "US$2,500",
+      "guests": "20 to 60 guests",
+      "desc": "Ceremony and reception, beautifully set above the valley.",
+      "inc": [
+        "Ceremony and reception setup",
+        "Floral décor",
+        "Dining setup",
+        "Venue coordination"
+      ]
+    },
+    {
+      "name": "The Signature Wedding",
+      "price": "US$3,500",
+      "guests": "Up to 60 guests",
+      "desc": "Our most complete celebration, styled and served for you.",
+      "inc": [
+        "Premium floral styling",
+        "Reception setup",
+        "Gourmet buffet",
+        "Beverage service",
+        "Event coordination"
+      ]
+    }
+  ],
+  "proposals": [
+    {
+      "name": "Essential Proposal",
+      "price": "US$300",
+      "guests": "For two",
+      "desc": "A beautiful, intimate setting for your question.",
+      "inc": []
+    },
+    {
+      "name": "Signature Proposal",
+      "price": "US$600",
+      "guests": "For two",
+      "desc": "Romantic décor and personal details to make it unforgettable.",
+      "inc": []
+    },
+    {
+      "name": "Luxury Proposal",
+      "price": "US$1,000",
+      "guests": "For two",
+      "desc": "Our most extraordinary proposal experience.",
+      "inc": []
+    }
+  ],
+  "picnics": [
+    {
+      "name": "Table for Two",
+      "tag": "Couples' favourite",
+      "price": "US$75",
+      "guests": "Per couple",
+      "desc": "An intimate picnic designed for two. A beautifully styled private setting, gourmet picnic treats, welcome refreshments and breathtaking hilltop views. Perfect for anniversaries, date days and simply spending quality time together.",
+      "inc": []
+    },
+    {
+      "name": "Friends in the Hills",
+      "price": "US$175",
+      "guests": "4 friends · extra guest US$35",
+      "desc": "A beautiful outdoor gathering for your favourite people. A shared gourmet picnic, premium picnic styling, refreshments, group photo opportunities and the peaceful beauty of the hills.",
+      "inc": []
+    },
+    {
+      "name": "The Sunset Experience",
+      "price": "",
+      "guests": "",
+      "desc": "Experience the magic of golden hour at Monzi Hills. A beautifully styled sunset picnic with a dedicated photography setup, scenic views and the perfect atmosphere for capturing special moments.",
+      "inc": []
+    },
+    {
+      "name": "The Bridal Edit",
+      "price": "",
+      "guests": "",
+      "desc": "Celebrate the bride-to-be in style. Elegant white and champagne décor, personalised bridal signage, sophisticated table styling and a beautiful setting for a memorable bridal celebration.",
+      "inc": []
+    },
+    {
+      "name": "The Proposal Experience",
+      "price": "",
+      "guests": "",
+      "desc": "Some moments deserve an extraordinary setting. Intimate romantic décor, beautiful floral arrangements, personalised details and a breathtaking backdrop for your special question.",
+      "inc": []
+    },
+    {
+      "name": "The Girls' Day Out",
+      "price": "",
+      "guests": "",
+      "desc": "Gather your favourite ladies for a day of good food, laughter and relaxation. A beautifully styled brunch, a dedicated photography corner, fun games and time to unwind in nature.",
+      "inc": []
+    },
+    {
+      "name": "The Birthday Edit",
+      "price": "",
+      "guests": "",
+      "desc": "Make your special day unforgettable. Personalised birthday décor, a beautiful cake, floral styling, a birthday backdrop and thoughtful finishing touches.",
+      "inc": []
+    }
+  ],
+  "camping": [
+    {
+      "name": "Under the Stars",
+      "price": "US$160",
+      "guests": "2 guests",
+      "desc": "A romantic overnight bush camping experience.",
+      "inc": [
+        "Private furnished tent",
+        "Comfortable bedding",
+        "Dinner",
+        "Breakfast",
+        "Camp setup and lighting",
+        "Outdoor seating and stargazing"
+      ]
+    },
+    {
+      "name": "Couples Bush Escape",
+      "price": "US$195",
+      "guests": "2 guests",
+      "desc": "An intimate camping getaway with extra romantic touches.",
+      "inc": [
+        "Decorated private tent",
+        "Comfortable bedding",
+        "Dinner and breakfast",
+        "Private picnic experience",
+        "Camp lighting",
+        "Outdoor relaxation space"
+      ]
+    },
+    {
+      "name": "Friends' Bush Camp",
+      "price": "US$280",
+      "guests": "4 guests",
+      "desc": "Gather your favourite people for an overnight adventure.",
+      "inc": [
+        "Furnished camping accommodation",
+        "Dinner and breakfast",
+        "Camping setup",
+        "Outdoor dining arrangement",
+        "Camp lighting",
+        "Shared outdoor relaxation area"
+      ]
+    },
+    {
+      "name": "Private Family Camp",
+      "price": "US$300",
+      "guests": "4 guests",
+      "desc": "A private nature escape for families.",
+      "inc": [
+        "Private camping setup",
+        "Comfortable tents and bedding",
+        "Dinner and breakfast",
+        "Outdoor dining arrangement",
+        "Camp lighting",
+        "Family relaxation space"
+      ]
+    }
+  ],
+  "retreats": [
+    {
+      "name": "Monzi Reconnect",
+      "price": "US$120",
+      "guests": "2 guests",
+      "desc": "A private experience designed for two people to slow down and reconnect.",
+      "inc": [
+        "Private nature walk",
+        "Picnic lunch",
+        "Relaxation session",
+        "Private outdoor setting"
+      ]
+    },
+    {
+      "name": "Monzi Reset Day",
+      "price": "US$160",
+      "guests": "4 guests",
+      "desc": "A refreshing nature escape to restore and recharge.",
+      "inc": [
+        "Welcome refreshments",
+        "Guided nature walk",
+        "Picnic lunch",
+        "Relaxation session",
+        "Outdoor relaxation space"
+      ]
+    },
+    {
+      "name": "Girls' Nature Escape",
+      "price": "US$240",
+      "guests": "6 guests",
+      "desc": "A beautiful day out with friends, surrounded by nature.",
+      "inc": [
+        "Private group picnic setup",
+        "Refreshments",
+        "Sharing platters",
+        "Outdoor games",
+        "Photography opportunities",
+        "Relaxation time"
+      ]
+    },
+    {
+      "name": "Private Group Retreat",
+      "price": "US$320",
+      "guests": "8 guests",
+      "desc": "A private group escape for friends, small teams or special gatherings.",
+      "inc": [
+        "Private group setup",
+        "Welcome refreshments",
+        "Group activities",
+        "Lunch",
+        "Outdoor relaxation"
+      ]
+    }
+  ]
+}
 };

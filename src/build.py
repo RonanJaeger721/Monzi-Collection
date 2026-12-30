@@ -22,19 +22,30 @@ def head(title, desc, page, accent="var(--olive)", hdr_always=False):
 <button class="burger" aria-label="Menu" aria-expanded="false"><span></span><span></span></button></div></header><main id="main">"""
 
 FOOT = r"""</main><footer class="ftr"><div class="wrap"><div class="top">
-<div><a class="brand" href="index.html" aria-label="The Monzi Collection home"><img class="mk" src="assets/logo/collection-mark-light.svg" alt=""><span class="wm"><small>THE</small><b>MONZI</b><small>COLLECTION</small></span></a><p class="promise">Stay. Glow. Live.</p><p style="opacity:.7;margin-top:14px;max-width:34ch;font-size:14px">One dream. Three brands. One lifestyle.</p><p class="wa-line"><a href="https://wa.me/263782862447" target="_blank" rel="noopener">WhatsApp +263 78 286 2447</a></p></div>
+<div><a class="brand" href="index.html" aria-label="The Monzi Collection home"><img class="mk" src="assets/logo/collection-mark-light.svg" alt=""><span class="wm"><small>THE</small><b>MONZI</b><small>COLLECTION</small></span></a><p class="promise">Stay. Glow. Live.</p><p style="opacity:.7;margin-top:14px;max-width:34ch;font-size:14px">One dream. Three brands. One lifestyle.</p><p class="wa-line"><a href="https://wa.me/263720030199" target="_blank" rel="noopener">WhatsApp +263 72 003 0199</a><br><a href="mailto:experiences@monzihills.com">experiences@monzihills.com</a><br><span style="opacity:.75">Goromonzi–Ruwa area, 40 min from Harare CBD</span></p></div>
 <div><h4>The Collection</h4><ul><li><a href="about.html">About the Collection</a></li><li><a href="monzi-hills.html">Monzi Hills</a></li><li><a href="monzi-botanica.html">Monzi Botanica</a></li><li><a href="monzi-living.html">Monzi Living</a></li></ul></div>
-<div><h4>Visit</h4><ul><li><a href="monzi-hills.html#plan">Plan your stay</a></li><li><a href="monzi-hills.html#weddings">Weddings</a></li><li><a href="monzi-hills.html#cave">Cave Rock Bar &amp; Lounge</a></li><li><a href="contact.html">Contact us</a></li></ul></div>
+<div><h4>Monzi Hills</h4><ul><li><a href="weddings.html">Weddings &amp; Proposals</a></li><li><a href="picnics.html">Picnic Collection</a></li><li><a href="camping.html">Bush Camping</a></li><li><a href="day-retreats.html">Day Retreats</a></li><li><a href="contact.html">Bookings &amp; contact</a></li></ul></div>
 <div><h4>Join the Monzi community</h4><form class="nl" novalidate><label class="sr" for="nl-e" style="position:absolute;left:-999px">Email</label><input id="nl-e" type="email" placeholder="Your email address" autocomplete="email"><button>Join</button></form><p style="font-size:12px;opacity:.6;margin-top:10px">Opens WhatsApp to add you to the list.</p></div>
 </div><div class="bot"><span>© <span data-year></span> The Monzi Collection. All rights reserved.</span>
 <a class="credit" href="https://www.jaegermedia.co.zw/" target="_blank" rel="noopener">Designed &amp; Developed by Jaeger Media &amp; Technologies (Pvt) Ltd ↗</a></div></div></footer>
+<dialog id="book" aria-labelledby="book-t"><div class="dh"><div><h3 id="book-t">Book your Monzi experience</h3><p>Tell us what you're planning and our team will get back to you.</p></div><button type="button" data-close aria-label="Close">×</button></div>
+<form class="light-form" data-wa="Hello Monzi Hills, I'd like to book an experience." novalidate>
+<div class="f-row"><div class="fld"><label for="b-exp">Experience</label><select id="b-exp" data-label="Experience"></select></div><div class="fld"><label for="b-pkg">Package</label><select id="b-pkg" data-label="Package"></select></div></div>
+<div class="f-row"><div class="fld"><label for="b-date">Preferred date</label><input id="b-date" type="date" required data-label="Preferred date" data-msg="Choose a preferred date."><span class="err"></span></div><div class="fld"><label for="b-guests">Number of guests</label><input id="b-guests" type="number" min="1" max="300" value="2" required data-label="Guests" data-msg="How many guests?"><span class="err"></span></div></div>
+<div class="f-row"><div class="fld"><label for="b-name">Your name</label><input id="b-name" required autocomplete="name" data-label="Name" data-msg="Please add your name."><span class="err"></span></div><div class="fld"><label for="b-tel">WhatsApp number</label><input id="b-tel" type="tel" autocomplete="tel" data-label="WhatsApp number" placeholder="+263"></div></div>
+<div class="fld"><label for="b-note">Special requests</label><textarea id="b-note" data-label="Special requests" placeholder="Occasion, dietary needs, add-ons..."></textarea></div>
+<button class="btn solid" style="width:100%%;justify-content:center">Send enquiry on WhatsApp <span class="ar">→</span></button><p class="handoff" style="color:var(--muted)"></p>
+<p style="font-size:12px;color:var(--muted);margin-top:8px">Advance reservation only. A deposit secures your booking. Or email experiences@monzihills.com</p></form></dialog>
+<a class="wa-fab" href="https://wa.me/263720030199?text=Hello%%20Monzi%%20Hills%%2C%%20I%%27d%%20like%%20to%%20make%%20a%%20booking." target="_blank" rel="noopener"><svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.8 11.8 0 0 0 4.5 4c1.7.7 2.3.8 3.2.6a2.7 2.7 0 0 0 1.8-1.3 2.2 2.2 0 0 0 .1-1.3c0-.1-.2-.2-.4-.3Z"/></svg>Book on WhatsApp</a>
 <div class="lb" role="dialog" aria-modal="true" aria-label="Image viewer"><img alt="" src="data:image/gif;base64,R0lGODlhAQABAAAAACw="><button class="x" aria-label="Close">×</button><button class="pv" aria-label="Previous">‹</button><button class="nx" aria-label="Next">›</button></div>
 <script src="assets/js/lenis.min.js"></script><script src="assets/js/data.js?v=%(d)s"></script><script src="assets/js/site.js?v=%(s)s"></script><script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script></body></html>"""
 
 def foot():
     return FOOT % {"d": ver("assets/js/data.js"), "s": ver("assets/js/site.js"), }
 
+FALLBACK = {"pc-hero": "sunset-deck", "pc-sunset": "sunset-deck", "pc-proposal": "wedding-floral"}
 def img(src, alt, cls="", lazy=True, full=None):
+    if not (ROOT / f"assets/img/{src}.webp").exists(): src = FALLBACK.get(src, src)
     return f'<img src="assets/img/{src}.webp" alt="{alt}"{" loading=lazy" if lazy else ""}{f" class={cls}" if cls else ""}{f" data-full=assets/img/{full}.webp" if full else ""}>'
 
 def collage(ids, alt):
@@ -49,7 +60,7 @@ home = head("The Monzi Collection | Stay. Glow. Live.", "The Monzi Collection br
 <div class="wrap"><p class="eyebrow fade-in" style="color:#E8D3A8">The Monzi Collection · Three Brands. One Lifestyle.</p>
 <h1><span class="w"><span>Stay.</span></span> <span class="w"><span>Glow.</span></span> <span class="w"><span><em>Live.</em></span></span></h1>
 <div class="hero-row fade-in"><p>A vision brought to life through hospitality, beauty and the art of living.</p>
-<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn light" href="#brands">Discover our brands <span class="ar">→</span></a><a class="btn solid" href="monzi-hills.html#plan" style="--accent:#B08A4A">Plan a stay</a></div></div></div><span class="scroll-cue" aria-hidden="true"></span></section>
+<div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn light" href="#brands">Discover our brands <span class="ar">→</span></a><button type="button" class="btn solid" data-book="" style="--accent:#B08A4A">Book an experience</button></div></div></div><span class="scroll-cue" aria-hidden="true"></span></section>
 
 <section class="sec"><div class="wrap intro"><div class="rv"><p class="eyebrow">Welcome to the Collection</p><h2 style="margin-top:18px">Life, experienced <em>beautifully.</em></h2></div>
 <div class="rv d1"><p class="lead">The Monzi Collection is a lifestyle brand built around the belief that life should be experienced beautifully, thoughtfully and meaningfully.</p>
@@ -77,72 +88,90 @@ home = head("The Monzi Collection | Stay. Glow. Live.", "The Monzi Collection br
 
 <section class="sec" style="padding-bottom:110px"><div class="wrap rail-head"><div class="rv"><p class="eyebrow">Featured Experiences</p><h2 style="margin-top:14px">Moments at <em>Monzi Hills.</em></h2></div><div class="rail-ctl" data-rail="r1"><button data-dir="prev" aria-label="Previous">←</button><button data-dir="next" aria-label="Next">→</button></div></div>
 <div class="rail" id="r1">
-<a class="card" href="monzi-hills.html#weddings"><figure>{img('wedding-aisle','Wedding aisle beside the pool at sunset')}</figure><h3>Weddings</h3><p>Say I do where love meets breathtaking views.</p></a>
-<a class="card" href="monzi-hills.html#cave"><figure>{img('cave-lounge','Monzi Cave Rock Bar and Lounge lit by lanterns')}</figure><h3>Cave Rock Bar &amp; Lounge</h3><p>Firelight, stone, music and great company.</p></a>
-<a class="card" href="monzi-hills.html#stay"><figure>{img('chalet','A-frame Monzi Lodge chalet at golden hour')}</figure><h3>Luxury Chalets</h3><p>Seven private chalets, each with a story of its own.</p></a>
-<a class="card" href="monzi-hills.html#plan"><figure>{img('sunset-deck','Private deck overlooking the valley at sunset')}</figure><h3>Sunset Decks</h3><p>Scenic views from private decks.</p></a>
-<a class="card" href="monzi-hills.html#plan"><figure>{img('garden-dining-circle','Circular garden dining deck lit at dusk')}</figure><h3>Signature Dining</h3><p>Locally inspired cuisine with panoramic views.</p></a>
+<a class="card" href="weddings.html"><figure>{img('wedding-aisle','Wedding aisle beside the pool at sunset')}</figure><h3>Weddings &amp; Proposals</h3><p>Intimate weddings from US$700. Proposals from US$300.</p></a>
+<a class="card" href="picnics.html"><figure>{img('pc-hero','A styled Monzi Hills picnic in the hills')}</figure><h3>The Picnic Collection</h3><p>Styled picnics from US$75.</p></a>
+<a class="card" href="camping.html"><figure>{img('sunset-deck','Sunset over the hills')}</figure><h3>Bush Camping</h3><p>Sleep under the stars from US$160.</p></a>
+<a class="card" href="day-retreats.html"><figure>{img('garden-path','Lantern-lit garden path')}</figure><h3>Day Retreats</h3><p>Slow down and reconnect from US$120.</p></a>
+<a class="card" href="picnics.html"><figure>{img('pc-sunset','The Sunset Experience picnic at golden hour')}</figure><h3>The Sunset Experience</h3><p>Golden hour, styled for you.</p></a>
 </div></section>
 
 <section class="sec" style="background:var(--cream)"><div class="wrap quote rv"><img class="mk" src="assets/logo/collection-mark.svg" alt="The Monzi Collection"><blockquote>One dream. Three brands. One lifestyle.</blockquote><p class="eyebrow">Welcome to The Monzi Collection</p><div style="margin-top:34px"><a class="btn solid" href="about.html">Our story <span class="ar">→</span></a></div></div></section>
 """ + foot()
 
-# ---------------- HILLS ----------------
-plan_form = """<form class="glass" data-wa="Hello Monzi Hills, I'd like to plan a visit." novalidate>
-<span class="lbl">What are you planning?</span><div class="chips" data-label="Occasion" data-chips-required>
-""" + "".join(f'<label><input type="checkbox" name="occ" value="{o}"><span>{o}</span></label>' for o in ["Chalet stay", "Wedding", "Corporate retreat", "Wellness retreat", "Spa day", "Cave Rock evening", "Signature dining", "Private celebration"]) + """</div><p class="err" style="font-size:12px;color:#F2C48D;margin:-12px 0 12px"></p>
-<div class="f-row"><div class="fld"><label for="p-in">Arrival</label><input id="p-in" type="date" data-label="Arrival"></div><div class="fld"><label for="p-out">Departure</label><input id="p-out" type="date" data-label="Departure"></div></div>
-<div class="f-row">""" + stepper("guests", "Guests", 2, 1, 300) + stepper("chalets", "Chalets", 1, 0, 7) + """</div>
-<div class="fld"><label for="p-name">Your name</label><input id="p-name" required data-label="Name" autocomplete="name" placeholder="Full name" data-msg="Please add your name."><span class="err"></span></div>
-<div class="fld"><label for="p-note">Anything we should know?</label><textarea id="p-note" data-label="Notes" placeholder="Celebration details, dietary needs, timings..."></textarea></div>
-<button class="btn solid" style="--accent:#B08A4A;width:100%;justify-content:center">Continue on WhatsApp <span class="ar">→</span></button>
-<p class="handoff">This opens WhatsApp with your plan filled in. The Monzi team confirms availability and rates.</p></form>"""
+# ---------------- HILLS (outdoor experiences hub) ----------------
+HILLS_SUB = [("monzi-hills.html", "Overview"), ("weddings.html", "Weddings & Proposals"), ("picnics.html", "Picnics"), ("camping.html", "Bush Camping"), ("day-retreats.html", "Day Retreats"), ("monzi-hills.html#gallery", "Gallery"), ("contact.html", "Bookings")]
+def subnav(cur):
+    return '<nav class="subnav" aria-label="Monzi Hills"><div class="wrap">' + ''.join(f'<a href="{h}"{" aria-current=page" if h == cur else ""}>{t}</a>' for h, t in HILLS_SUB) + '</div></nav>'
 
-hills = head("Monzi Hills | Hilltop Estate, Luxury Chalets, Weddings & Retreats", "Monzi Hills is an intimate hilltop estate with 7 luxury chalets, weddings, retreats, spa, signature dining and the Monzi Cave Rock Bar & Lounge.", "monzi-hills.html") + f"""
-<section class="hero center"><div class="bg">{img('estate-pool-dusk','Monzi Hills infinity pool and terraces at dusk', lazy=False)}</div>
-<div class="wrap" style="text-align:center"><img src="assets/logo/hills-light.png" alt="Monzi Hills, Hilltop Estate. With Love From Our Hills To Your Heart. Luxury Chalets, Weddings, Retreats." class="fade-in" style="width:min(520px,86vw);margin:0 auto 26px;filter:drop-shadow(0 6px 30px rgba(0,0,0,.35))">
-<div class="fade-in" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn solid" href="#plan" style="--accent:#B08A4A">Plan your stay <span class="ar">→</span></a><a class="btn light" href="#menu">The Experience Menu</a></div></div><span class="scroll-cue" aria-hidden="true"></span></section>
+BOOKING_INFO = ["All experiences are by advance reservation.", "Bookings are subject to availability.", "A deposit is required to secure a booking.", "Final payment deadlines are shared on confirmation.", "Special dietary requirements must be shared in advance.", "Customised experiences are available on request.", "Exact arrival instructions are shared after confirmation.", "Private bookings only."]
+def booking_info(title="Good to know before you book"):
+    return f'''<section class="sec dark"><div class="wrap"><div class="split" style="align-items:start"><div class="rv"><p class="eyebrow">Booking information</p><h2 style="margin-top:14px">{title}</h2></div>
+<div class="rv d1"><ul class="info-list">{''.join(f'<li>{x}</li>' for x in BOOKING_INFO)}</ul><button type="button" class="btn light" data-book="" style="margin-top:34px">Enquire &amp; Reserve <span class="ar">→</span></button></div></div></div></section>'''
 
-<section class="sec" id="stay"><div class="wrap"><div class="intro"><div class="rv"><p class="eyebrow">Stay Beautifully.</p><h2 style="margin-top:16px">With love, from our hills <em>to your heart.</em></h2></div>
-<div class="rv d1"><p class="lead">Monzi Hills is an intimate hilltop estate created for memorable escapes, beautiful celebrations, weddings and restorative retreats. A place where nature, comfort and meaningful experiences come together.</p>
-<p>Seven private luxury chalets with en-suite bedrooms, private decks and scenic views. Monzi Botanica rituals in the spa and chalets. Evenings by firelight in the Cave Rock Bar &amp; Lounge.</p></div></div>
-<div class="strip rv d2" style="margin-top:64px"><div><b>7</b><span>Private luxury chalets</span></div><div><b>6</b><span>Signature experiences</span></div><div><b>3</b><span>Brands, one lifestyle</span></div></div></div></section>
+def exp_hero(img_name, alt, eyebrow, title, lead, key):
+    return f'''<section class="hero"><div class="bg">{img(img_name, alt, lazy=False)}</div>
+<div class="wrap"><p class="eyebrow fade-in" style="color:#E8D3A8">{eyebrow}</p><h1 class="split-words" style="font-size:clamp(54px,9vw,140px)">{title}</h1>
+<div class="hero-row fade-in"><p>{lead}</p><div style="display:flex;gap:12px;flex-wrap:wrap"><a class="btn light" href="#packages">View packages <span class="ar">→</span></a><button type="button" class="btn solid" data-book="{key}" style="--accent:#B08A4A">Enquire &amp; Reserve</button></div></div></div><span class="scroll-cue" aria-hidden="true"></span></section>'''
 
-<section class="sec" style="padding-top:0"><div class="wrap"><div class="split"><figure class="mask">{img('chalet','The Monzi Lodge chalet with A-frame thatched roof and private deck')}</figure>
-<div class="copy rv"><p class="eyebrow">Our Luxury Chalets</p><h2 style="margin-top:14px">Each with a story <em>of its own.</em></h2><p class="lead">Thatched A-frame chalets set along lantern-lit paths, opening onto decks that face the valley.</p>
-<ul style="list-style:none;margin-top:22px;border-top:1px solid var(--line)">{''.join(f'<li style="padding:12px 0;border-bottom:1px solid var(--line)">{t}</li>' for t in ['En-suite bedrooms','Scenic views and private decks','Gourmet in-room meals','Monzi Botanica amenities'])}</ul><a class="btn solid" href="#plan">Enquire about a stay <span class="ar">→</span></a></div></div></div></section>
+hills = head("Monzi Hills | Weddings, Picnics, Bush Camping & Day Retreats near Harare", "Monzi Hills is a hilltop destination in the Goromonzi–Ruwa area, about 40 minutes from Harare CBD, for intimate weddings, proposals, curated picnics, bush camping and day retreats.", "monzi-hills.html") + f"""
+<section class="hero center"><div class="bg">{img('estate-pool-dusk','Monzi Hills at dusk', lazy=False)}</div>
+<div class="wrap" style="text-align:center"><img src="assets/logo/hills-light.png" alt="Monzi Hills, Hilltop Estate. With Love From Our Hills To Your Heart." class="fade-in" style="width:min(500px,84vw);margin:0 auto 22px;filter:drop-shadow(0 6px 30px rgba(0,0,0,.35))">
+<p class="fade-in" style="max-width:52ch;margin:0 auto 26px;color:rgba(251,248,242,.88)">A beautiful hilltop destination for intimate weddings, romantic proposals, curated picnics, bush camping and private retreats.</p>
+<div class="fade-in" style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap"><a class="btn light" href="#experiences">Explore our experiences <span class="ar">→</span></a><button type="button" class="btn solid" data-book="" style="--accent:#B08A4A">Make a booking</button></div></div><span class="scroll-cue" aria-hidden="true"></span></section>
+{subnav('monzi-hills.html')}
+<section class="sec"><div class="wrap intro"><div class="rv"><p class="eyebrow">More than a destination</p><h2 style="margin-top:16px">A little nature. A little luxury. <em>A lot of peace.</em></h2></div>
+<div class="rv d1"><p class="lead">Escape the ordinary and reconnect with nature at Monzi Hills, set in the rolling hills of the Goromonzi–Ruwa area, about 40 minutes from Harare CBD.</p>
+<p>Whether you're planning a romantic picnic, an intimate wedding, a night under the stars or a relaxing day away, we curate memorable outdoor experiences surrounded by nature. Every booking is private and prepared especially for you.</p>
+<div class="strip" style="margin-top:34px"><div><b>40 min</b><span>From Harare CBD</span></div><div><b>5</b><span>Ways to experience the hills</span></div><div><b>100%</b><span>Private bookings</span></div></div></div></div></section>
 
-<section class="sec dark" id="menu"><div class="wrap"><div class="rail-head" style="margin:0"><div class="rv"><p class="eyebrow">The Monzi Hills Experience Menu</p><h2 style="margin-top:14px">Extraordinary moments. <em>Timeless memories.</em></h2></div><p class="lead rv d1" style="max-width:38ch">A collection of signature experiences designed to relax, reconnect and inspire.</p></div>
-<div class="xp"><div class="xp-tabs" role="tablist" aria-label="Experiences"></div><div class="xp-view" id="xp-view" role="tabpanel" aria-live="polite"></div></div></div></section>
+<section class="sec" id="experiences" style="padding-top:0"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Choose your experience</p><h2 style="margin-top:14px">Explore the hills. <em>Create lasting memories.</em></h2></div></div>
+<div class="exp-grid">
+<a class="exp rv" href="weddings.html">{img('wedding-aisle','Wedding aisle by the pool at sunset')}<div class="in"><h3>Weddings &amp; Proposals</h3><p>Intimate weddings and unforgettable proposals.</p><span class="from">From US$300</span></div></a>
+<a class="exp rv d1" href="picnics.html">{img('pc-hero','A styled Monzi Hills picnic in the hills')}<div class="in"><h3>Picnic Experiences</h3><p>Curated outdoor dining, celebrations and private picnics.</p><span class="from">From US$75</span></div></a>
+<a class="exp rv d2" href="camping.html">{img('sunset-deck','Sunset over the hills from a private deck')}<div class="in"><h3>Bush Camping</h3><p>Sleep under the stars. Wake up to the hills.</p><span class="from">From US$160</span></div></a>
+<a class="exp rv d3" href="day-retreats.html">{img('garden-path','Lantern-lit garden path at Monzi Hills')}<div class="in"><h3>Day Retreats</h3><p>Slow down, breathe deeply and reconnect.</p><span class="from">From US$120</span></div></a>
+</div></div></section>
 
-<section class="sec" id="weddings"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Weddings &amp; Celebrations</p><h2 style="margin-top:14px">Say I do <em>above the valley.</em></h2></div><a class="btn solid rv d1" href="#plan">Plan your wedding <span class="ar">→</span></a></div>
-<div class="mosaic" data-gallery>
-<figure class="m-a mask">{img('wedding-floral','Floral wedding arch and reception by the Monzi Hills pool')}</figure>
-<figure class="m-b mask">{img('wedding-aisle','White wedding aisle beside the infinity pool at sunset')}</figure>
-<figure class="m-c mask">{img('wedding-pool','Reception terrace with the Monzi monogram dance floor')}</figure>
-<figure class="m-d mask">{img('garden-path','Garden path leading to the dining circle')}</figure>
-<figure class="m-e mask">{img('estate-aerial-chalets','The estate lit for an evening celebration')}</figure></div>
-<p class="lead rv" style="margin-top:34px">Ceremony and reception settings, customised wedding packages, bridal preparation suites and exclusive use of the estate.</p></div></section>
+<section class="sec" style="background:var(--olive);color:var(--ivory)"><div class="wrap"><p class="eyebrow rv" style="color:#E8D3A8">Made for your moments</p><h2 class="rv d1" style="margin-top:14px;max-width:18ch">Birthdays. Anniversaries. Bridal celebrations. Proposals. <em>Romantic escapes.</em></h2><p class="lead rv d2" style="color:rgba(251,248,242,.8);margin-top:22px">Whatever the occasion, let us create the setting.</p></div></section>
 
-<section class="sec dark" id="cave" style="background:#1B1710"><div class="wrap"><div class="split rev"><figure class="mask">{img('cave-bar','Inside the Monzi Cave Rock Bar with stone walls and lanterns')}</figure>
-<div class="copy rv"><p class="eyebrow">Monzi Cave Rock Bar &amp; Lounge</p><h2 style="margin-top:14px">Firelight, stone, music <em>and great company.</em></h2>
-<p class="lead">Carved into the granite of the hill, the lounge is where evenings at Monzi Hills begin and end.</p>
-<div class="pillars" style="grid-template-columns:1fr 1fr;margin-top:30px"><div><b>Cocktails</b><p>Signature cocktails and fine wines.</p></div><div><b>Live music</b><p>Acoustic sessions and themed nights.</p></div><div><b>Sunset hours</b><p>Golden light over the boulders.</p></div><div><b>Private</b><p>Celebrations for your own guests.</p></div></div>
-<a class="btn light" href="#plan" style="margin-top:34px">Book a Cave Rock evening <span class="ar">→</span></a></div></div>
-<div class="mosaic" data-gallery style="margin-top:60px"><figure class="m-c mask">{img('cave-entrance','Stone steps leading to the Cave Rock lounge entrance')}</figure><figure class="m-d mask">{img('cave-lounge','Leather lounge seating inside the cave bar')}</figure><figure class="m-e mask">{img('x-cave','Candle-lit bar inside the cave')}</figure></div></div></section>
+<section class="sec" id="gallery"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Gallery</p><h2 style="margin-top:14px">The Monzi experience.</h2></div><p class="lead rv d1" style="max-width:34ch">Select any image to view it larger.</p></div>
+<div class="gfilters" role="group" aria-label="Filter gallery"><button aria-pressed="true" data-g="all">All</button><button aria-pressed="false" data-g="weddings">Weddings</button><button aria-pressed="false" data-g="picnics">Picnics</button><button aria-pressed="false" data-g="estate">The estate</button></div>
+<div class="gallery" data-gallery>%GALLERY%</div></div></section>
 
-<section class="sec" style="background:var(--olive);color:var(--ivory)"><div class="wrap"><p class="eyebrow rv">More than a destination. It's an experience.</p>
-<div class="five rv d1"><div><b>Scenic Views</b><p>Breathtaking landscapes at every turn.</p></div><div><b>Intimate Spaces</b><p>For meaningful moments.</p></div><div><b>Luxury &amp; Comfort</b><p>Thoughtful details, exceptional service.</p></div><div><b>Nature &amp; Tranquility</b><p>Reconnect with what matters.</p></div><div><b>Signature Experiences</b><p>Created for a lifetime of memories.</p></div></div></div></section>
+<section class="sec" style="padding-top:0"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Coming to the hills</p><h2 style="margin-top:14px">The estate, <em>in the making.</em></h2></div><p class="lead rv d1" style="max-width:40ch">Our vision for Monzi Hills keeps growing. These are the spaces we are creating next.</p></div>
+<div class="soon"><div class="rv"><figure class="mask">{img('chalet','Concept of a Monzi Hills luxury chalet')}</figure><h4>Luxury chalets</h4><p>Private chalets with en-suite bedrooms and decks facing the valley.</p></div>
+<div class="rv d1"><figure class="mask">{img('cave-bar','Concept of the Monzi Cave Rock Bar & Lounge')}</figure><h4>Cave Rock Bar &amp; Lounge</h4><p>Firelight, stone, music and great company.</p></div>
+<div class="rv d2"><figure class="mask">{img('estate-aerial-day','Concept of the Monzi Hills estate from above')}</figure><h4>The hilltop estate</h4><p>A destination for celebrations, stays and retreats.</p></div></div></div></section>
+""" + booking_info("Your escape awaits.") + foot()
 
-<section class="sec"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Gallery</p><h2 style="margin-top:14px">The estate.</h2></div><p class="lead rv d1" style="max-width:34ch">Select any image to view it larger.</p></div>
-<div class="mosaic" data-gallery>
-<figure class="m-a mask">{img('estate-aerial-day','Aerial view of Monzi Hills chalets and main lodge by day')}</figure><figure class="m-b mask">{img('sunset-deck','Sunset deck with lanterns and armchairs')}</figure>
-<figure class="m-c mask">{img('garden-dining-circle','Circular dining deck in the gardens')}</figure><figure class="m-d mask">{img('cave-entrance','Stone steps to the Cave Rock lounge')}</figure><figure class="m-e mask">{img('chalet','A Monzi Hills chalet at golden hour')}</figure></div></div></section>
+weddings = head("Weddings & Proposals at Monzi Hills | Elopements, Intimate Weddings", "Celebrate love at Monzi Hills: elopement, intimate and signature wedding packages, and proposal experiences, about 40 minutes from Harare CBD.", "monzi-hills.html") + exp_hero('wedding-floral', 'Wedding reception styled by the Monzi Hills pool', 'Weddings &amp; Proposals', 'Celebrate love <em>at Monzi Hills.</em>', 'Beautiful celebrations, intimate weddings and unforgettable proposals, set against the rolling hills of Goromonzi.', 'weddings') + subnav('weddings.html') + f"""
+<section class="sec"><div class="wrap intro"><div class="rv"><p class="eyebrow">Say I do above the valley</p><h2 style="margin-top:16px">Where love meets <em>breathtaking views.</em></h2></div><div class="rv d1"><p class="lead">From a private elopement for two to a styled celebration for sixty, every Monzi Hills wedding is coordinated by our team and shaped around you.</p></div></div></section>
+<section class="sec" id="packages" style="padding-top:0"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Wedding packages</p><h2 style="margin-top:14px">Three ways to <em>celebrate.</em></h2></div></div><div class="pkgs" data-pkgs="weddings"></div></div></section>
+<section class="sec" style="padding-top:0"><div class="mosaic wrap" data-gallery><figure class="m-a mask">{img('wedding-aisle','Wedding aisle beside the infinity pool')}</figure><figure class="m-b mask">{img('wedding-pool','Reception terrace with dance floor')}</figure><figure class="m-c mask">{img('pc-proposal','Monzi Hills proposal setup')}</figure><figure class="m-d mask">{img('garden-dining-circle','Garden dining circle at dusk')}</figure><figure class="m-e mask">{img('estate-aerial-chalets','The estate lit for an evening celebration')}</figure></div></section>
+<section class="sec" id="proposals" style="background:var(--cream)"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Proposal experiences</p><h2 style="margin-top:14px">Some moments deserve <em>an extraordinary setting.</em></h2></div><p class="lead rv d1" style="max-width:38ch">Romantic décor, flowers, personal details and a breathtaking backdrop for your question. Tell us your plan and we'll handle the rest.</p></div><div class="pkgs" data-pkgs="proposals"></div></div></section>
+""" + booking_info() + foot()
 
-<section class="sec plan" id="plan"><div class="bg">{img('estate-aerial-day','Monzi Hills estate')}</div><div class="wrap plan-grid">
-<div class="rv"><p class="eyebrow" style="color:#E8D3A8">Enquiries &amp; Reservations</p><h2 style="margin-top:14px">Plan your time <em>at Monzi Hills.</em></h2><p class="lead" style="color:rgba(251,248,242,.8);margin-top:18px">Choose what you'd like, add your dates and guests, and we'll prepare your enquiry for the Monzi team.</p></div>
-<div class="rv d1">{plan_form}</div></div></section>
-""" + foot()
+picnics = head("The Monzi Hills Picnic Collection | Luxury Picnics near Harare", "Luxury styled picnics at Monzi Hills, Goromonzi: Table for Two, Friends in the Hills, The Sunset Experience, The Bridal Edit, The Proposal Experience, The Girls' Day Out and The Birthday Edit.", "monzi-hills.html") + exp_hero('pc-hero', 'A styled Monzi Hills picnic set in the hills', 'The Monzi Hills Picnic Collection', 'Beautiful moments. <em>Thoughtfully curated.</em>', 'Escape the ordinary and discover the art of outdoor indulgence, just 40 minutes from Harare CBD.', 'picnics') + subnav('picnics.html') + f"""
+<section class="sec"><div class="wrap intro"><div class="rv"><p class="eyebrow">Not just a picnic</p><h2 style="margin-top:16px">Come for the views. Stay for the moments. <em>Leave with memories.</em></h2></div>
+<div class="rv d1"><p class="lead">Set against the rolling hills of Goromonzi, the Monzi Hills Picnic Collection brings together elegant styling, beautiful scenery, delicious food and unforgettable experiences.</p><p>Whether you're planning a romantic afternoon for two, celebrating a birthday, gathering your favourite people or creating a special moment with someone you love, we have a picnic experience designed around you.</p></div></div></section>
+<section class="sec" id="packages" style="padding-top:0"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Our signature picnic experiences</p><h2 style="margin-top:14px">Discover your <em>picnic experience.</em></h2></div></div><div class="pkgs" data-pkgs="picnics" data-img="1"></div></div></section>
+<section class="sec dark"><div class="wrap split" style="align-items:start"><div class="rv"><p class="eyebrow">More than a picnic</p><h2 style="margin-top:14px">It's an <em>experience.</em></h2><p class="lead" style="margin-top:18px">Depending on your package, your experience may include:</p></div>
+<ul class="info-list rv d1">{''.join(f'<li>{x}</li>' for x in ['Beautifully styled picnic settings','Premium cushions, throws and comfortable seating','Elegant table décor and floral arrangements','Gourmet picnic baskets or shared dining','Welcome refreshments','Scenic photography spots','Personalised celebration details','Access to our hilltop surroundings'])}</ul></div>
+<div class="wrap"><p class="rv" style="margin-top:34px;opacity:.75">Additional enhancements, such as cakes, florals and photography, can be arranged to make your experience even more memorable.</p></div></section>
+<section class="sec"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Picnic gallery</p><h2 style="margin-top:14px">Styled in the hills.</h2></div></div><div class="gallery" data-gallery>%PICNIC_GALLERY%</div></div></section>
+""" + booking_info("Your moment is waiting.") + foot()
+
+camping = head("Bush Camping at Monzi Hills | Under the Stars near Harare", "Overnight bush camping at Monzi Hills: furnished tents, dinner and breakfast, camp lighting and stargazing, about 40 minutes from Harare CBD.", "monzi-hills.html") + exp_hero('sunset-deck', 'Golden sunset over the hills at Monzi Hills', 'Monzi Bush Camping', 'Sleep under the stars. <em>Wake up to the hills.</em>', 'Comfortable tented escapes with outdoor dining, warm lighting and peaceful surroundings.', 'camping') + subnav('camping.html') + f"""
+<section class="sec"><div class="wrap intro"><div class="rv"><p class="eyebrow">Under the stars</p><h2 style="margin-top:16px">The magic of outdoor living, <em>with comfort.</em></h2></div>
+<div class="rv d1"><p class="lead">Experience the magic of outdoor living with the comfort of a beautifully prepared tented escape.</p><p>Camping is by private booking. Tent setup, bedding, dinner and breakfast are included according to your package. Check-in and check-out times are confirmed when you book.</p></div></div></section>
+<section class="sec" id="packages" style="padding-top:0"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Camping packages</p><h2 style="margin-top:14px">Choose your <em>night in the hills.</em></h2></div></div><div class="pkgs four" data-pkgs="camping"></div></div></section>
+""" + booking_info() + foot()
+
+retreats = head("Day Retreats at Monzi Hills | Wellness & Nature Escapes near Harare", "Day retreats at Monzi Hills: nature walks, picnic lunches, relaxation sessions and private group escapes, about 40 minutes from Harare CBD.", "monzi-hills.html") + exp_hero('garden-path', 'Lantern-lit garden path through Monzi Hills', 'Monzi Day Retreats', 'Slow down. Reconnect. <em>Recharge.</em>', 'Nature, relaxation, good food and meaningful moments in a peaceful outdoor setting.', 'retreats') + subnav('day-retreats.html') + f"""
+<section class="sec"><div class="wrap intro"><div class="rv"><p class="eyebrow">A day away</p><h2 style="margin-top:16px">Breathe deeply. <em>Reconnect.</em></h2></div>
+<div class="rv d1"><p class="lead">Monzi Day Retreats are designed for people who need a little time away from busy schedules and everyday responsibilities.</p><p>Wellness sessions and guided activities are led by suitably qualified facilitators.</p></div></div></section>
+<section class="sec" id="packages" style="padding-top:0"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Day retreat packages</p><h2 style="margin-top:14px">Find your <em>reset.</em></h2></div></div><div class="pkgs four" data-pkgs="retreats"></div></div></section>
+""" + booking_info() + foot()
 
 # ---------------- BOTANICA ----------------
 bot = head("Monzi Botanica | Natural Skin & Hair Care", "Monzi Botanica celebrates the beauty of nature through thoughtfully developed skin and hair care. Pure Care. Naturally.", "monzi-botanica.html", accent="#33402A", hdr_always=True) + f"""
@@ -212,7 +241,7 @@ about = head("About The Monzi Collection | Three Expressions. One Distinctive Li
 contact = head("Contact The Monzi Collection", "Enquire about Monzi Hills stays, weddings and retreats, Monzi Botanica products or Monzi Living furniture.", "contact.html", hdr_always=True) + f"""
 <section class="sec" style="padding-top:170px"><div class="wrap split" style="align-items:start">
 <div class="rv"><p class="eyebrow">Contact Us</p><h1 style="font-size:clamp(52px,7vw,110px);margin-top:16px">Let's create <em>something beautiful.</em></h1>
-<p class="lead" style="margin-top:22px">Tell us which Monzi brand you're enquiring about and we'll prepare your message for the team on WhatsApp.</p><p class="lead" style="margin-top:14px">Or message us directly: <a href="https://wa.me/263782862447" target="_blank" rel="noopener" style="text-decoration:underline">+263 78 286 2447</a></p>
+<p class="lead" style="margin-top:22px">Tell us which Monzi brand you're enquiring about and we'll prepare your message for the team on WhatsApp. For Monzi Hills experiences, choose a package and we'll confirm availability.</p><div class="contact-cards"><div><b>WhatsApp bookings</b><a href="https://wa.me/263720030199" target="_blank" rel="noopener">+263 72 003 0199</a></div><div><b>Email</b><a href="mailto:experiences@monzihills.com">experiences@<wbr>monzihills.com</a></div><div><b>Find us</b><span>Goromonzi–Ruwa area, about 40 minutes from Harare CBD</span></div></div>
 <figure class="mask" style="margin-top:40px;border-radius:6px;overflow:hidden;aspect-ratio:4/3">{img('sunset-deck','A private Monzi Hills deck at sunset')}</figure></div>
 <form class="light-form rv d1" data-wa="Hello Monzi Collection," novalidate style="background:var(--cream);padding:clamp(22px,3vw,40px);border-radius:14px">
 <span class="lbl">Which brand?</span><div class="chips" data-label="Brand" data-chips-required>{''.join(f'<label><input type="checkbox" value="{b}"><span>{b}</span></label>' for b in ['Monzi Hills','Monzi Botanica','Monzi Living','The Collection'])}</div><p class="err" style="font-size:12px;color:#A3452B;margin:-12px 0 12px"></p>
@@ -222,7 +251,17 @@ contact = head("Contact The Monzi Collection", "Enquire about Monzi Hills stays,
 <button class="btn solid" style="width:100%;justify-content:center">Continue on WhatsApp <span class="ar">→</span></button><p class="handoff" style="color:var(--muted)">This opens WhatsApp with your message filled in. Press send there to reach us.</p></form></div></section>
 """ + foot()
 
-pages = {"index.html": home, "monzi-hills.html": hills, "monzi-botanica.html": bot, "monzi-living.html": living, "about.html": about, "contact.html": contact}
+import json as _json
+_gpath = ROOT / "assets/img/gallery.json"
+_gal = _json.loads(_gpath.read_text()) if _gpath.exists() else []
+_base = [("estate-pool-dusk","The pool and terraces at dusk","estate"),("wedding-floral","Floral wedding arch by the pool","weddings"),("estate-aerial-day","Monzi Hills from above","estate"),("wedding-aisle","Wedding aisle at sunset","weddings"),("garden-dining-circle","Garden dining circle","estate"),("wedding-pool","Reception terrace","weddings"),("sunset-deck","Sunset deck","estate"),("garden-path","Garden path","estate")]
+def _fig(f, alt, g): return f'<figure class="rv" data-g="{g}"><img loading="lazy" src="assets/img/{f}.webp" alt="{alt}"></figure>'
+_pic = [(x["f"], x["alt"], "picnics") for x in _gal]
+gallery_html = "".join(_fig(*x) for x in (_pic[:8] + _base))
+picnic_gallery_html = "".join(_fig(*x) for x in _pic) or "".join(_fig(*x) for x in _base[:4])
+hills = hills.replace("%GALLERY%", gallery_html)
+picnics = picnics.replace("%PICNIC_GALLERY%", picnic_gallery_html)
+pages = {"index.html": home, "monzi-hills.html": hills, "weddings.html": weddings, "picnics.html": picnics, "camping.html": camping, "day-retreats.html": retreats, "monzi-botanica.html": bot, "monzi-living.html": living, "about.html": about, "contact.html": contact}
 for name, html in pages.items():
     assert "\u2014" not in html, f"em dash in {name}"
     (ROOT / name).write_text(html, encoding="utf-8")
