@@ -249,6 +249,10 @@
     $$('.gallery figure').forEach(fg => fg.hidden = b.dataset.g !== 'all' && fg.dataset.g !== b.dataset.g);
   }));
 
+  /* mobile booking button appears after the hero */
+  const fab = $('.wa-fab');
+  if (fab) { const f = () => fab.classList.toggle('on', scrollY > innerHeight * .6); addEventListener('scroll', f, { passive: true }); f(); }
+
   /* newsletter */
   $$('.nl').forEach(f => f.addEventListener('submit', e => {
     e.preventDefault(); const i = $('input', f);

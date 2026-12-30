@@ -522,3 +522,7 @@ dialog#book[open]{animation:dlg .5s var(--ease)}
 .contact-cards a,.contact-cards span{font:400 22px/1.3 var(--serif)}
 @media(max-width:760px){.contact-cards{grid-template-columns:1fr}}
 .subnav{transition:top .6s var(--ease)}
+.hero .bg canvas.scene{display:block;width:100%;height:100%}
+.hero.illus::after{background:linear-gradient(180deg,rgba(20,22,12,.35) 0%,rgba(20,22,12,0) 22%,rgba(20,22,12,0) 55%,rgba(20,22,12,.55) 100%)}
+.wa-fab{opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .5s var(--ease),transform .5s var(--ease)}
+.wa-fab.on{opacity:1;transform:none;pointer-events:auto}
