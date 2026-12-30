@@ -526,3 +526,27 @@ dialog#book[open]{animation:dlg .5s var(--ease)}
 .hero.illus::after{background:linear-gradient(180deg,rgba(20,22,12,.35) 0%,rgba(20,22,12,0) 22%,rgba(20,22,12,0) 55%,rgba(20,22,12,.55) 100%)}
 .wa-fab{opacity:0;transform:translateY(20px);pointer-events:none;transition:opacity .5s var(--ease),transform .5s var(--ease)}
 .wa-fab.on{opacity:1;transform:none;pointer-events:auto}
+
+/* 30 Dec: add-ons, picnic cards, land, gift sets, posters */
+.addon-wrap{margin-top:56px}
+.addon-wrap .addons{margin-top:18px}
+.pkgs.pics .pkg figure{aspect-ratio:4/3}
+.land-row{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:12px}
+.land-row figure{aspect-ratio:3/4;overflow:hidden;border-radius:2px;cursor:zoom-in}
+.land-row figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.land-row figure:hover img{transform:scale(1.04)}
+.land-row figure:nth-child(even){margin-top:48px}
+@media(max-width:1100px){.land-row{grid-template-columns:repeat(3,minmax(0,1fr))}.land-row figure:nth-child(even){margin-top:0}.land-row figure:nth-child(3n+2){margin-top:40px}}
+@media(max-width:560px){.land-row{display:flex;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 calc(var(--pad)*-1);padding:0 var(--pad) 8px}.land-row figure{flex:0 0 72%;scroll-snap-align:start;margin-top:0!important}}
+.gifts{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line)}
+.gift{background:var(--ivory);display:grid;grid-template-columns:1fr;transition-delay:var(--d)}
+.gift figure{aspect-ratio:16/9;overflow:hidden;background:#fff}
+.gift figure img{width:100%;height:100%;object-fit:cover;transition:transform 1.2s var(--ease)}
+.gift:hover figure img{transform:scale(1.04)}
+.gift-body{padding:30px 28px 32px;display:flex;flex-direction:column;gap:12px}
+.gift-body h3{font-size:clamp(26px,2.2vw,34px);font-weight:400}
+.gift-body .btn{align-self:flex-start;margin-top:14px}
+@media(max-width:760px){.gifts{grid-template-columns:1fr}}
+.gallery.posters{columns:4}
+@media(max-width:1100px){.gallery.posters{columns:3}}@media(max-width:860px){.gallery.posters{columns:2}}
+.addon-wrap .addons{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));column-gap:48px}.addon-wrap .addons span{white-space:nowrap;font-size:18px}

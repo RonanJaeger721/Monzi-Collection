@@ -229,6 +229,22 @@
     </article>`).join('');
     watch(box);
   });
+  $$('[data-addons]').forEach(box => {
+    const list = (D.hills && D.hills.addons && D.hills.addons[box.dataset.addons]) || [];
+    box.innerHTML = list.map(([n, v]) => `<div><b>${esc(n)}</b><span>${esc(v)}</span></div>`).join('');
+    if (!list.length) box.parentNode.remove();
+  });
+  $$('[data-gifts]').forEach(box => {
+    box.innerHTML = (D.gifts || []).map((g, i) => {
+      const msg = encodeURIComponent(`Hello Monzi Botanica, I'd like to order ${g.name}.`);
+      return `<article class="gift rv" style="--d:${(i % 2) * 90}ms"><figure>
+        <img loading="lazy" src="${esc(g.img)}" alt="${esc(g.name)} gift box by Monzi Botanica"></figure>
+        <div class="gift-body"><p class="pkg-no">${esc(g.line)}</p><h3>${esc(g.name)}</h3><p class="pkg-desc">${esc(g.desc)}</p>
+        <ul class="pkg-inc">${g.inc.map(x => `<li>${esc(x)}</li>`).join('')}</ul>
+        <a class="btn solid" href="https://wa.me/${D.whatsapp}?text=${msg}" target="_blank" rel="noopener">Enquire on WhatsApp <span class="ar">→</span></a></div></article>`;
+    }).join('');
+    watch(box);
+  });
   const dlg = $('#book');
   if (dlg) {
     const f = $('form', dlg), selExp = $('#b-exp', f), selPkg = $('#b-pkg', f);
