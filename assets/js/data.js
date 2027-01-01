@@ -819,6 +819,88 @@ window.MONZI = {
         ],
         "up": "Extra nights, private chef, facilitated workshops, massage treatments, themed dinners"
       }
+    ],
+    "kickoff": [
+      {
+        "name": "The Strategy Session",
+        "tag": "Annual business planning",
+        "price": "",
+        "guests": "For directors and senior management",
+        "desc": "An annual business planning and leadership retreat to review the year gone by and set the direction for 2027.",
+        "inc": [
+          "Private meeting venue with boardroom-style seating",
+          "Welcome tea, coffee and breakfast bites",
+          "Mid-morning tea break",
+          "Gourmet working lunch and afternoon refreshments",
+          "Projector and screen (subject to availability)",
+          "Flip charts, stationery and writing materials",
+          "Dedicated event coordinator"
+        ]
+      },
+      {
+        "name": "The Leadership Alignment Retreat",
+        "tag": "Vision. Direction. Execution.",
+        "price": "",
+        "guests": "For senior management and leadership teams",
+        "desc": "Align your leadership team around one vision and a common direction for the year ahead.",
+        "inc": [
+          "Private retreat setting",
+          "Welcome refreshments",
+          "Facilitated leadership discussions and alignment exercises",
+          "Strategy workshop space",
+          "Gourmet lunch and an outdoor networking session",
+          "Group photography and closing refreshments"
+        ],
+        "up": "Professional business facilitator, leadership coach or motivational speaker"
+      },
+      {
+        "name": "The Team Kick-Off",
+        "tag": "One team. One vision.",
+        "price": "",
+        "guests": "For your whole workforce",
+        "desc": "Bring everyone together to launch the new business year, share the vision and motivate your people.",
+        "inc": [
+          "Welcome drinks",
+          "Company year-ahead address",
+          "Presentations and departmental updates",
+          "Team-building activities and group challenges",
+          "Gourmet lunch",
+          "Employee recognition segment",
+          "Music, entertainment and group photographs"
+        ]
+      },
+      {
+        "name": "The Corporate Reset",
+        "tag": "Reconnect. Recharge. Refocus.",
+        "price": "",
+        "guests": "Planning plus wellness",
+        "desc": "Combine annual planning with employee wellness in one restorative day in the hills.",
+        "inc": [
+          "Welcome wellness refreshments",
+          "Morning strategy or planning session",
+          "Guided wellness activity and nature walk",
+          "Gourmet brunch or lunch",
+          "Relaxation lounge",
+          "Team connection activities and closing reflection"
+        ]
+      },
+      {
+        "name": "Day Delegate Package",
+        "tag": "The essentials",
+        "price": "",
+        "guests": "Per delegate",
+        "desc": "A beautiful, well-organised venue for your annual planning meeting, with everything your team needs for the day.",
+        "inc": [
+          "Meeting venue",
+          "Welcome tea or coffee",
+          "Morning tea break",
+          "Lunch",
+          "Afternoon tea break",
+          "Drinking water and conference stationery",
+          "Basic presentation facilities"
+        ],
+        "up": "Team-building, dinner, entertainment and accommodation"
+      }
     ]
   },
   "gifts": [
