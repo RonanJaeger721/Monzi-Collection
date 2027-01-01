@@ -599,3 +599,8 @@ dialog#book[open]{animation:dlg .5s var(--ease)}
 .prog{list-style:none;border-top:1px solid var(--line)}
 .prog li{display:grid;grid-template-columns:80px 1fr;gap:18px;padding:14px 0;border-bottom:1px solid var(--line);font-size:15px}
 .prog b{font:italic 20px var(--serif);color:var(--olive);font-weight:400}
+
+.founder-photo{margin-top:36px;max-width:420px}
+.founder-photo img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:2px}
+.founder-photo figcaption{font:italic 16px var(--serif);color:var(--muted);margin-top:12px}
+@media(max-width:900px){.founder-photo{max-width:none}}
