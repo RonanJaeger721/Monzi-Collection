@@ -550,3 +550,25 @@ dialog#book[open]{animation:dlg .5s var(--ease)}
 .gallery.posters{columns:4}
 @media(max-width:1100px){.gallery.posters{columns:3}}@media(max-width:860px){.gallery.posters{columns:2}}
 .addon-wrap .addons{grid-template-columns:repeat(auto-fill,minmax(300px,1fr));column-gap:48px}.addon-wrap .addons span{white-space:nowrap;font-size:18px}
+
+/* corporate */
+.pkg-up{font-size:13.5px;color:var(--muted);border-left:2px solid var(--gold);padding-left:12px;margin-top:4px}
+.pkg-up b{display:block;font:500 10px var(--sans);letter-spacing:.18em;text-transform:uppercase;color:var(--olive);margin-bottom:4px}
+.ev-list{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:1px;background:rgba(251,248,242,.14);border:1px solid rgba(251,248,242,.14);margin-top:40px}
+.ev-list div{background:var(--ink,#1c1f14);padding:26px 22px}
+.dark .ev-list div{background:inherit}
+.ev-list h4{font:400 24px/1.15 var(--serif);margin-bottom:8px}
+.ev-list p{font-size:14px;opacity:.72}
+.fmt{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin-top:36px}
+.fmt div{border-top:1px solid var(--line);padding-top:18px}
+.fmt b{font:400 26px var(--serif);display:block;margin-bottom:6px;color:var(--olive)}
+.fmt span{font-size:14px;color:var(--muted)}
+.upg{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin-top:36px}
+.upg div{background:var(--ivory);padding:28px 24px}.upg h4{font:400 24px var(--serif);margin-bottom:8px}.upg p{font-size:14px;color:var(--muted)}
+@media(max-width:980px){.ev-list,.fmt{grid-template-columns:1fr 1fr}.upg{grid-template-columns:1fr 1fr}}
+@media(max-width:560px){.ev-list,.fmt,.upg{grid-template-columns:1fr}}
+.exp-grid.five{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:1200px){.exp-grid.five{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media(max-width:980px){.exp-grid.five{grid-template-columns:1fr 1fr}}
+@media(max-width:520px){.exp-grid.five{grid-template-columns:1fr}}
+@media(min-width:861px){.pkgs .pkg:last-child:nth-child(3n+2){grid-column:span 2}}@media(min-width:561px) and (max-width:860px){.pkgs .pkg:last-child:nth-child(odd){grid-column:span 2}}

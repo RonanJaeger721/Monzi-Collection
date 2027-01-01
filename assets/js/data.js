@@ -727,7 +727,99 @@ window.MONZI = {
           "Quote on request"
         ]
       ]
-    }
+    },
+    "corporate": [
+      {
+        "name": "The Executive Escape",
+        "tag": "Leadership & strategy",
+        "price": "",
+        "guests": "Half-day, full-day or overnight",
+        "desc": "An exclusive retreat for directors, executives, business owners and management teams who need a peaceful place to reconnect, reflect and plan ahead.",
+        "inc": [
+          "Exclusive reserved meeting space",
+          "Boardroom-style or outdoor meeting setup",
+          "Welcome drinks and gourmet breakfast bites",
+          "Tea, coffee, water and refreshments throughout",
+          "Working lunch with a curated menu",
+          "Notepads, pens and meeting stationery",
+          "Screen, projector and presentation equipment (subject to availability)",
+          "Afternoon refreshments",
+          "Dedicated event coordinator"
+        ],
+        "up": "Overnight chalet accommodation, private chef dinner, wellness treatments, facilitated leadership workshops"
+      },
+      {
+        "name": "The Team Reconnect",
+        "tag": "Team building",
+        "price": "",
+        "guests": "Full-day experience",
+        "desc": "A refreshing day away from the office to reward your staff, strengthen teamwork and bring people closer together.",
+        "inc": [
+          "Welcome drinks and light refreshments",
+          "Styled outdoor gathering area",
+          "Facilitated team-building activities",
+          "Group challenges, interactive games and lawn games",
+          "Gourmet buffet lunch or outdoor picnic dining",
+          "Afternoon snacks and refreshments",
+          "Background music",
+          "Group photography session",
+          "Dedicated event host"
+        ],
+        "up": "Branded team shirts, trophies, DJ, professional photography, cocktail station, overnight stays"
+      },
+      {
+        "name": "The Monzi Reset",
+        "tag": "Corporate wellness",
+        "price": "",
+        "guests": "Half-day or full-day",
+        "desc": "Give your team time to slow down, recharge and return to work refreshed. Made for staff wellness programmes and employee appreciation.",
+        "inc": [
+          "Welcome wellness drinks",
+          "Guided stretching or gentle movement",
+          "Guided meditation or relaxation",
+          "Nature walks",
+          "Wellness-themed interactive sessions",
+          "Healthy gourmet brunch or lunch",
+          "Fresh fruit and hydration station",
+          "Relaxation lounge and quiet reflection time"
+        ],
+        "up": "Massage therapists, spa treatments, yoga instructor, wellness facilitator, overnight accommodation"
+      },
+      {
+        "name": "The Monzi Social",
+        "tag": "Corporate celebrations",
+        "price": "",
+        "guests": "4 to 6 hours or customised",
+        "desc": "Year-end functions, awards evenings, networking and company anniversaries, planned and hosted for you in the hills.",
+        "inc": [
+          "Private event venue booking",
+          "Event planning and coordination",
+          "Tables, chairs, themed décor and table styling",
+          "Welcome drinks and a curated food menu",
+          "Waitstaff and service team",
+          "Background music and basic event lighting",
+          "Bar and beverage service arrangements",
+          "Event photography area"
+        ],
+        "up": "Live band, DJ, MC, stage and sound, branded backdrops, florals, custom menus, videography"
+      },
+      {
+        "name": "The Monzi Residential Retreat",
+        "tag": "Overnight",
+        "price": "",
+        "guests": "2 days, 1 night",
+        "desc": "A complete escape from the office for executive and management teams, combining working sessions, hospitality and rest. Accommodation is subject to chalet availability.",
+        "inc": [
+          "Day 1: arrival refreshments and private strategy space",
+          "Day 1: working lunch, team-building or wellness activities",
+          "Day 1: sunset refreshments and private group dinner",
+          "Overnight chalet accommodation",
+          "Day 2: breakfast and a morning nature walk or wellness session",
+          "Day 2: closing strategy or reflection session, lunch and departure"
+        ],
+        "up": "Extra nights, private chef, facilitated workshops, massage treatments, themed dinners"
+      }
+    ]
   },
   "gifts": [
     {

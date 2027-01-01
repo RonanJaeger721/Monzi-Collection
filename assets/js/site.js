@@ -215,16 +215,17 @@
 
   /* ---------- Monzi Hills packages + booking ---------- */
   const esc = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
-  const EXP = { weddings: 'Weddings', proposals: 'Proposals', picnics: 'Picnic Experiences', camping: 'Bush Camping', retreats: 'Day Retreats' };
+  const EXP = { weddings: 'Weddings', proposals: 'Proposals', picnics: 'Picnic Experiences', camping: 'Bush Camping', retreats: 'Day Retreats', corporate: 'Corporate Retreats & Events' };
   $$('[data-pkgs]').forEach(box => {
     const key = box.dataset.pkgs, list = (D.hills && D.hills[key]) || [];
     box.innerHTML = list.map((p, i) => `<article class="pkg rv" style="--d:${(i % 3) * 80}ms">
       ${box.dataset.img && p.img ? `<figure><img loading="lazy" src="${esc(p.img)}" alt="${esc(p.name)} at Monzi Hills"></figure>` : ''}
       <div class="pkg-top"><span class="pkg-no">${String(i + 1).padStart(2, '0')}</span>${p.tag ? `<span class="pkg-tag">${esc(p.tag)}</span>` : ''}</div>
       <h3>${esc(p.name)}</h3>
-      <p class="pkg-price">${p.price ? esc(p.price) : 'Price on enquiry'}${p.guests ? `<span>${esc(p.guests)}</span>` : ''}</p>
+      <p class="pkg-price">${p.price ? esc(p.price) : (key === 'corporate' ? 'Tailored quote' : 'Price on enquiry')}${p.guests ? `<span>${esc(p.guests)}</span>` : ''}</p>
       <p class="pkg-desc">${esc(p.desc)}</p>
       ${p.inc.length ? `<ul class="pkg-inc">${p.inc.map(x => `<li>${esc(x)}</li>`).join('')}</ul>` : ''}
+      ${p.up ? `<p class="pkg-up"><b>Optional upgrades</b>${esc(p.up)}</p>` : ''}
       <button type="button" class="btn solid pkg-btn" data-book="${key}" data-pkg="${esc(p.name)}">Enquire &amp; Reserve <span class="ar">→</span></button>
     </article>`).join('');
     watch(box);

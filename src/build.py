@@ -99,7 +99,7 @@ home = head("The Monzi Collection | Stay. Glow. Live.", "The Monzi Collection br
 """ + foot()
 
 # ---------------- HILLS (outdoor experiences hub) ----------------
-HILLS_SUB = [("monzi-hills.html", "Overview"), ("weddings.html", "Weddings & Proposals"), ("picnics.html", "Picnics"), ("camping.html", "Bush Camping"), ("day-retreats.html", "Day Retreats"), ("monzi-hills.html#gallery", "Gallery"), ("contact.html", "Bookings")]
+HILLS_SUB = [("monzi-hills.html", "Overview"), ("weddings.html", "Weddings & Proposals"), ("picnics.html", "Picnics"), ("camping.html", "Bush Camping"), ("day-retreats.html", "Day Retreats"), ("corporate.html", "Corporate"), ("monzi-hills.html#gallery", "Gallery"), ("contact.html", "Bookings")]
 def subnav(cur):
     return '<nav class="subnav" aria-label="Monzi Hills"><div class="wrap">' + ''.join(f'<a href="{h}"{" aria-current=page" if h == cur else ""}>{t}</a>' for h, t in HILLS_SUB) + '</div></nav>'
 
@@ -122,14 +122,15 @@ hills = head("Monzi Hills | Weddings, Picnics, Bush Camping & Day Retreats near 
 <section class="sec"><div class="wrap intro"><div class="rv"><p class="eyebrow">More than a destination</p><h2 style="margin-top:16px">A little nature. A little luxury. <em>A lot of peace.</em></h2></div>
 <div class="rv d1"><p class="lead">Escape the ordinary and reconnect with nature at Monzi Hills, set in the rolling hills of the Goromonzi–Ruwa area, about 40 minutes from Harare CBD.</p>
 <p>Whether you're planning a romantic picnic, an intimate wedding, a night under the stars or a relaxing day away, we curate memorable outdoor experiences surrounded by nature. Every booking is private and prepared especially for you.</p>
-<div class="strip" style="margin-top:34px"><div><b>40 min</b><span>From Harare CBD</span></div><div><b>5</b><span>Ways to experience the hills</span></div><div><b>100%</b><span>Private bookings</span></div></div></div></div></section>
+<div class="strip" style="margin-top:34px"><div><b>40 min</b><span>From Harare CBD</span></div><div><b>6</b><span>Ways to experience the hills</span></div><div><b>100%</b><span>Private bookings</span></div></div></div></div></section>
 
 <section class="sec" id="experiences" style="padding-top:0"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Choose your experience</p><h2 style="margin-top:14px">Explore the hills. <em>Create lasting memories.</em></h2></div></div>
-<div class="exp-grid">
+<div class="exp-grid five">
 <a class="exp rv" href="weddings.html">{img('wedding-aisle','Wedding aisle by the pool at sunset')}<div class="in"><h3>Weddings &amp; Proposals</h3><p>Intimate weddings and unforgettable proposals.</p><span class="from">From US$300</span></div></a>
 <a class="exp rv d1" href="picnics.html">{img('pc-hero','A styled Monzi Hills picnic in the hills')}<div class="in"><h3>Picnic Experiences</h3><p>Curated outdoor dining, celebrations and private picnics.</p><span class="from">From US$75</span></div></a>
 <a class="exp rv d2" href="camping.html">{img('sunset-deck','Sunset over the hills from a private deck')}<div class="in"><h3>Bush Camping</h3><p>Sleep under the stars. Wake up to the hills.</p><span class="from">From US$160</span></div></a>
 <a class="exp rv d3" href="day-retreats.html">{img('garden-path','Lantern-lit garden path at Monzi Hills')}<div class="in"><h3>Day Retreats</h3><p>Slow down, breathe deeply and reconnect.</p><span class="from">From US$120</span></div></a>
+<a class="exp rv d4" href="corporate.html">{img('garden-dining-circle','Garden dining circle set for a corporate gathering')}<div class="in"><h3>Corporate Retreats</h3><p>Meet, connect and celebrate in the hills.</p><span class="from">Tailored quotes</span></div></a>
 </div></div></section>
 
 <section class="sec" style="background:var(--olive);color:var(--ivory)"><div class="wrap"><p class="eyebrow rv" style="color:#E8D3A8">Made for your moments</p><h2 class="rv d1" style="margin-top:14px;max-width:18ch">Birthdays. Anniversaries. Bridal celebrations. Proposals. <em>Romantic escapes.</em></h2><p class="lead rv d2" style="color:rgba(251,248,242,.8);margin-top:22px">Whatever the occasion, let us create the setting.</p></div></section>
@@ -175,6 +176,22 @@ retreats = head("Day Retreats at Monzi Hills | Wellness & Nature Escapes near Ha
 <div class="rv d1"><p class="lead">Monzi Day Retreats are designed for people who need a little time away from busy schedules and everyday responsibilities.</p><p>Wellness sessions and guided activities are led by suitably qualified facilitators.</p></div></div></section>
 <section class="sec" id="packages" style="padding-top:0"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Day retreat packages</p><h2 style="margin-top:14px">Find your <em>reset.</em></h2></div></div><div class="pkgs four" data-pkgs="retreats"></div></div></section>
 """ + booking_info() + foot()
+
+
+EV=[("Corporate gala dinners","Elegant dining, décor and entertainment"),("Product launches","Branded event spaces and hospitality"),("Networking events","Cocktails, canapés and conversation"),("Awards &amp; recognition","Staff appreciation and award ceremonies"),("End-of-year functions","Dining, entertainment and celebration"),("Business workshops","Private meeting and workshop setups"),("Company anniversaries","Curated corporate celebrations"),("Private corporate functions","Bespoke events for your organisation")]
+UP=[("The Dining Experience","Gourmet buffet, plated meals, grazing tables and private chef dining."),("The Bar Experience","Mocktail station, juice bar, coffee station and beverage service."),("The Branding Experience","Company signage, branded welcome boards, banners and personalised gifts."),("The Entertainment Experience","Acoustic musicians, DJ, MC and interactive entertainment."),("The Relaxation Experience","Bean bags, outdoor lounges, picnic corners and scenic seating."),("The Memories Experience","Professional photography, video coverage and group portraits.")]
+FMT=[("Half-day retreat","Meetings and refreshments"),("Full-day retreat","Meetings, lunch and activities"),("Full-day corporate event","Private venue and event coordination"),("Overnight retreat","Accommodation, dining and activities")]
+corporate = head("Corporate Retreats & Events at Monzi Hills | Team Building near Harare", "Corporate retreats, team building, wellness days and company events at Monzi Hills, about 40 minutes from Harare CBD. Executive Escape, Team Reconnect, Monzi Reset, Monzi Social and overnight retreats.", "monzi-hills.html") + exp_hero('estate-aerial-day', 'The Monzi Hills estate from above', 'Corporate Retreats &amp; Events', 'Meet. Connect. <em>Reconnect.</em>', 'A different setting for a fresh perspective. Corporate retreats and exceptional events in the hills, about 40 minutes from Harare CBD.', 'corporate') + subnav('corporate.html') + f"""
+<section class="sec"><div class="wrap intro"><div class="rv"><p class="eyebrow">A different setting</p><h2 style="margin-top:16px">More than a meeting. <em>An experience.</em></h2></div>
+<div class="rv d1"><p class="lead">Step away from the everyday and discover a more inspiring way to meet, connect and celebrate.</p><p>Whether you're bringing your leadership team together for strategic planning, rewarding employees with a memorable day, hosting a corporate celebration or organising an intimate business gathering, Monzi Hills offers a refreshing alternative to conventional venues. Scenic outdoor dining, conversations beneath our signature tree and curated activities surrounded by nature.</p></div></div></section>
+<section class="sec" id="packages" style="padding-top:0"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">The corporate collection</p><h2 style="margin-top:14px">Meet differently. <em>Leave inspired.</em></h2></div><p class="lead rv d1" style="max-width:38ch">Choose a ready-made experience or ask us to shape one around your team. Every package is quoted for your group size and needs.</p></div><div class="pkgs corp" data-pkgs="corporate"></div></div></section>
+<section class="sec dark"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Corporate events</p><h2 style="margin-top:14px">Your event. <em>Our setting.</em></h2></div><p class="lead rv d1" style="max-width:38ch;color:rgba(251,248,242,.78)">Functions that are not retreats, hosted with the same care.</p></div>
+<div class="ev-list rv">""" + "".join(f'<div><h4>{a}</h4><p>{b}</p></div>' for a,b in EV) + """</div></div></section>
+<section class="sec"><div class="wrap"><div class="rail-head"><div class="rv"><p class="eyebrow">Tailor your experience</p><h2 style="margin-top:14px">Add what <em>your team</em> will love.</h2></div><p class="lead rv d1" style="max-width:36ch">Select upgrades to suit your budget. We include them in your proposal.</p></div>
+<div class="upg rv">""" + "".join(f'<div><h4>{a}</h4><p>{b}</p></div>' for a,b in UP) + """</div>
+<p class="eyebrow rv" style="margin-top:80px">Booking formats</p><div class="fmt rv">""" + "".join(f'<div><b>{a}</b><span>{b}</span></div>' for a,b in FMT) + """</div></div></section>
+<section class="sec" style="background:var(--cream)"><div class="wrap quote rv"><img class="mk" src="assets/logo/hills-mark.png" alt="Monzi Hills"><blockquote>Let's create your Monzi experience.</blockquote><p class="lead" style="max-width:52ch;margin:18px auto 0">Tell us about your organisation, preferred dates, number of guests and the experience you have in mind. We'll curate a proposal for your objectives and budget.</p><div style="margin-top:30px"><button type="button" class="btn solid" data-book="corporate">Request a proposal <span class="ar">→</span></button></div><p class="eyebrow" style="margin-top:26px">Private bookings · Bespoke packages · Day retreats · Overnight experiences</p></div></section>
+""" + foot()
 
 # ---------------- BOTANICA ----------------
 bot = head("Monzi Botanica | Natural Skin & Hair Care", "Monzi Botanica celebrates the beauty of nature through thoughtfully developed skin and hair care. Pure Care. Naturally.", "monzi-botanica.html", accent="#33402A", hdr_always=True) + f"""
@@ -269,7 +286,7 @@ gallery_html = "".join(_fig(*x) for x in (_pic[:8] + _base))
 picnic_gallery_html = "".join(_fig(*x) for x in _pic) or "".join(_fig(*x) for x in _base[:4])
 hills = hills.replace("%GALLERY%", gallery_html)
 picnics = picnics.replace("%PICNIC_GALLERY%", picnic_gallery_html)
-pages = {"index.html": home, "monzi-hills.html": hills, "weddings.html": weddings, "picnics.html": picnics, "camping.html": camping, "day-retreats.html": retreats, "monzi-botanica.html": bot, "monzi-living.html": living, "about.html": about, "contact.html": contact}
+pages = {"index.html": home, "monzi-hills.html": hills, "weddings.html": weddings, "picnics.html": picnics, "camping.html": camping, "day-retreats.html": retreats, "corporate.html": corporate, "monzi-botanica.html": bot, "monzi-living.html": living, "about.html": about, "contact.html": contact}
 for name, html in pages.items():
     assert "\u2014" not in html, f"em dash in {name}"
     (ROOT / name).write_text(html, encoding="utf-8")
